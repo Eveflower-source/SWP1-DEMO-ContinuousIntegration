@@ -6,6 +6,7 @@
 # separate terms of service, privacy policy, and support
 # documentation.
 name: Java CI with Maven
+run-name: ${{ github.actor }}
 
 on:
   push:
@@ -19,7 +20,7 @@ jobs:
   job1:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Workflow run was triggered"
+      - run: echo "Workflow run was triggered by a ${{ github.event_name }} event."
       
   job2:
     name: "Build and Test"
@@ -49,4 +50,12 @@ jobs:
       - name: Report result
         run: |
           echo "Build and Test result: ${{ needs.job2.result }}"
+
+  job4:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List all files in repository
+        run:  |
+          ls ${{ github.workspace }}
+    
           
