@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Report result
-        run: "Build and Test result: ${{ needs.job2.result }}"
+        run: echo "Build and Test result: ${{ needs.job2.result }}"
 
   job4:
     runs-on: ubuntu-latest
