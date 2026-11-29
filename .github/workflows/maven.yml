@@ -6,7 +6,7 @@
 # separate terms of service, privacy policy, and support
 # documentation.
 name: Java CI with Maven
-run-name: ${{ github.actor }}
+run-name: "${{ github.actor }}: ${{ github.event.head_commit.message }}"
 
 on:
   push:
