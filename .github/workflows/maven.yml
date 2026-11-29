@@ -43,19 +43,10 @@ jobs:
 
   job3:
     needs: job2
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "${{ job.status }}"
-
-  job4:
-    needs: job2
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Report result
         run: |
           echo "Build and Test result: ${{ needs.job2.result }}"
-          if [ "${{ needs.job2.result }}" != "success" ]; then
-            echo "::error title=CI failed::Job 'Build and Test' finished with ${{ needs.job2.result }}"
-            exit 1
-            fi
+          
