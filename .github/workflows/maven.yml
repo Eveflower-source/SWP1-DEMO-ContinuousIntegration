@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: List all files in repository
-        run:  |
-          ls ${{ github.workspace }}
+        run: |
+          ls "${GITHUB_WORKSPACE}"
     
           
