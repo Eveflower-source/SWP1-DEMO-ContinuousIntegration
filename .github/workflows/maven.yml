@@ -36,10 +36,10 @@ jobs:
           cache: maven
 
       - name: Build with Maven
-        run: mvn -B clean compile
+        run: mvn -B clean verify
 
       - name: Run unit test
-        run: mvn test
+        run: mvn test 
 
   job3:
     needs: job2
