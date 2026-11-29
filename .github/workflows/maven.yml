@@ -41,13 +41,6 @@ jobs:
       - name: Run unit test
         run: mvn test
 
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v6
-        with:
-          name: demo-ci-jar
-          path: target/demo-ci-1.0-SNAPSHOT.jar
-          if-no-files-found: warn
-
   job3:
     needs: job2
     runs-on: ubuntu-latest
