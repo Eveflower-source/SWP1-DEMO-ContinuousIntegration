@@ -1,4 +1,4 @@
-package com.swp.ci;
+package demo;
 
 public class Student implements Comparable<Student> {
 	private final String nachname;
