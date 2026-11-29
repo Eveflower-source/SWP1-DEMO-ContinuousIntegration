@@ -21,7 +21,7 @@ public class Student implements Comparable<Student> {
 	public int compareTo(Student o) {
 		int ergebnis = nachname.compareTo(o.nachname);
 		if (ergebnis != 0) {
-			return ergebnis;
+			return ergebnis
 		}
 		return vorname.compareTo(o.vorname);
 	}
