@@ -1,17 +1,16 @@
 {
   "problemMatcher": [
     {
-      "owner": "maven-compiler",
+      "owner": "maven-lint",
       "severity": "error",
       "pattern": [
         {
-          "regexp": "^(.+):\\sline\\s(\\d+),\\scol\\s(\\d+),\\s[Error\\]\\s-\\s(.+)\\s\\((.+)\\)$",
-           "file": 1,
-           "line": 2,
-           "column": 3,
-           "severity": 4,
-           "message": 5,
-           "code": 6
+          "regexp": "^(?:\\[\\w+\\]\\s+)?(.+):\\sline\\s(\\d+),\\scol\\s(\\d+),\\sError\\s-\\s(.+)\\s\\((.+)\\)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 4,
+          "code": 5
         }
       ]
     }
