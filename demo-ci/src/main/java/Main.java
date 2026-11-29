@@ -1,5 +1,5 @@
 
-package com.swp.ci;
+package demo;
 
 import java.util.Arrays;
 
