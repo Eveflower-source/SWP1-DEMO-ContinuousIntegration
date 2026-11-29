@@ -35,6 +35,9 @@ jobs:
           distribution: "temurin"
           cache: maven
 
+      - name: Register Maven problem matcher
+        run: echo "::add-matcher::.github/maven-matcher.json"
+
       - name: Build with Maven
         run: mvn -B clean verify 
 
