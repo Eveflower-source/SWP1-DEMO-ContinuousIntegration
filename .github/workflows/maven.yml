@@ -58,7 +58,7 @@ jobs:
     steps:
       - name: List all files in repository
         run: |
-          ls "${GITHUB_WORKSPACE}"
+          ls -la "${{ github.workspace }}"
   
     
           
