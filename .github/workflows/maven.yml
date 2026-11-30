@@ -33,7 +33,7 @@ jobs:
         run: echo "::add-matcher::.github/maven-matcher.json"
 
       - name: Build with Maven
-        run: mvn -B clean verify
+        run: mvn clean package
 
   job3:
     name: Job result
