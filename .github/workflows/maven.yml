@@ -38,11 +38,22 @@ jobs:
   job3:
     name: Job result
     needs: job2
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Report result
         run: |
           echo "Build and Test result: ${{ needs.job2.result }}"
+
+  
+  job5:
+    name: Job result
+    needs: job2
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report result
+        run: echo "Success"
 
   job4:
     name: List files
