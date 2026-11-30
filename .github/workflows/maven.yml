@@ -38,7 +38,6 @@ jobs:
   job3:
     name: Job result
     needs: job2
-    if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Report result
